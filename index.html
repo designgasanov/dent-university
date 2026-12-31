@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#191b1d">
+  <meta name="description" content="Dent University — очные курсы для стоматологов в Махачкале. Календарь обучения и программы преподавателей.">
+  <title>Dent University — курсы для стоматологов</title>
+  <link rel="icon" href="assets/logo.png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#courses">Перейти к курсам</a>
+  <div class="page">
+    <header class="header">
+      <a class="brand" href="#" aria-label="Dent University — главная"><img src="assets/logo.png" width="88" height="88" alt=""><span>DENT<br>UNIVERSITY</span></a>
+      <nav aria-label="Основная навигация"><a href="#courses">Курсы</a><button class="text-button" data-about>О клубе</button><a href="#contacts">Контакты</a></nav>
+      <a class="button button-outline contact-top" href="#contacts">Связаться</a>
+    </header>
+
+    <main>
+      <section class="calendar-section" id="calendar" aria-labelledby="calendar-title">
+        <div class="section-heading"><div><h2 id="calendar-title">Календарь курсов — 2027</h2><p class="muted calendar-subtitle">Январь — июнь <span>·</span> Махачкала</p></div><span class="calendar-hint">Выберите выделенную дату</span></div>
+        <div class="calendar-grid" id="calendar-grid"></div>
+        <noscript><p>Ближайшие занятия: 13–14, 16–17 и 23–24 января. Программы и контакты доступны ниже.</p></noscript>
+      </section>
+
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy"><div class="hero-brand"><img src="assets/logo.png" alt="" width="64" height="64"><div><strong>Dent University</strong><span>Образование для стоматологов</span></div></div><h1 id="hero-title">Знания, которые становятся практикой.</h1><p class="hero-description">Очные курсы и практические занятия с опытными лекторами.</p><div class="hero-actions"><a class="button button-primary" href="#courses">Выбрать курс</a><button class="underlined" data-year>Календарь курсов <span aria-hidden="true">↗</span></button></div></div>
+        <div class="hero-feature" role="region" aria-label="Ближайшие курсы"><p class="feature-label"><strong>Ближайший курс</strong></p><div class="slide-frame"><button class="slide-arrow prev" aria-label="Предыдущая афиша">‹</button><button class="slide-arrow next" aria-label="Следующая афиша">›</button><button id="featured-course" class="poster-button" data-course="sarkarov" aria-label="Открыть курс Ильдара Саркарова"><img src="assets/sarkarov.jpg" width="960" height="1200" alt="Ильдар Саркаров. Мастерство фронтальных реставраций" fetchpriority="high"></button></div><p class="slide-status" aria-live="polite">1 / 3 · Ильдар Саркаров</p></div>
+      </section>
+
+      <section class="courses-section" id="courses" aria-labelledby="courses-title">
+        <div class="section-heading courses-heading"><h2 id="courses-title">Ближайшие курсы</h2><div class="view-switch" role="group" aria-label="Вид курсов"><button class="active" data-view="posters" aria-pressed="true">Афиши</button><button data-view="dates" aria-pressed="false">По датам</button></div></div>
+        <div class="filter-status" id="filter-status" hidden><span aria-live="polite"></span><button class="underlined" id="reset-filter">Показать все курсы ×</button></div>
+        <div class="course-grid" id="course-grid">
+          <article class="course-card" data-id="sarkarov"><button class="poster-button" data-course="sarkarov" aria-label="Подробнее о курсе Ильдара Саркарова"><img src="assets/sarkarov.jpg" width="960" height="1200" alt="Афиша курса Ильдара Саркарова" loading="lazy"></button><div class="course-info"><p class="course-date">13–14 / 16–17 января</p><h3>Мастерство фронтальных реставраций</h3><p class="instructor">Ильдар Саркаров</p><div class="card-bottom"><span class="location">Махачкала</span><button class="underlined" data-course="sarkarov">О курсе ↗</button></div></div></article>
+          <article class="course-card" data-id="zakharov"><button class="poster-button" data-course="zakharov" aria-label="Подробнее о курсе Тимура Захарова"><img src="assets/zakharov.jpg" width="960" height="1200" alt="Афиша курса Гнатологическая база" loading="lazy"></button><div class="course-info"><p class="course-date">16–17 января</p><h3>Гнатологическая база</h3><p class="instructor">Тимур Захаров</p><div class="card-bottom"><span class="location">Махачкала</span><button class="underlined" data-course="zakharov">О курсе ↗</button></div></div></article>
+          <article class="course-card" data-id="popkov"><button class="poster-button" data-course="popkov" aria-label="Подробнее о курсе Василия Попкова"><img src="assets/popkov.jpg" width="960" height="1200" alt="Афиша курса Мукогингивальный подход" loading="lazy"></button><div class="course-info"><p class="course-date">23–24 января</p><h3>Мукогингивальный подход</h3><p class="instructor">Василий Попков</p><div class="card-bottom"><span class="location">Махачкала</span><button class="underlined" data-course="popkov">О курсе ↗</button></div></div></article>
+        </div>
+      </section>
+      <footer id="contacts" class="new-footer"><div class="footer-left"><div class="hero-brand"><img src="assets/logo.png" alt="" width="58" height="58"><div><strong>Dent University</strong><span>Образование для стоматологов</span></div></div><h2>Учимся. Практикуем. Растём.</h2><p class="footer-caption">Контакты</p><a href="https://www.instagram.com/dentist_university/" target="_blank" rel="noopener noreferrer">Instagram · @dentist_university ↗</a><a href="tel:+79298720062">8 (929) 872-00-62</a><a href="tel:+79604116896">8 (960) 411-68-96</a></div><div class="footer-right"><p class="copyright">© 2027 Dent University<br>Все права защищены</p><h3>Связаться с нами</h3><div class="social-buttons"><a class="button button-outline" href="https://wa.me/79604116896" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a><button class="button button-outline" data-telegram>Telegram ↗</button><a class="button button-outline" href="https://www.instagram.com/dentist_university/" target="_blank" rel="noopener noreferrer">Instagram ↗</a></div></div></footer>
+    </main>
+  </div>
+  <dialog id="course-dialog" aria-labelledby="dialog-title"><div class="dialog-bar"><span>DENT UNIVERSITY</span><button class="close-button" aria-label="Закрыть окно">×</button></div><div id="dialog-content"></div></dialog>
+</body>
+</html>
